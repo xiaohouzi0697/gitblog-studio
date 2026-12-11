@@ -56,6 +56,20 @@
       "order": 10,
       "createdAt": "2026-11-25T16:23Z",
       "updatedAt": "2026-11-25T17:12Z"
+    },
+    {
+      "title": "测试文章",
+      "directory": "test-topic",
+      "description": "",
+      "label": "",
+      "cover": "",
+      "coverImage": "",
+      "tags": [],
+      "order": 20,
+      "status": "",
+      "createdAt": "2026-12-11T06:45Z",
+      "updatedAt": "2026-12-11T06:45Z",
+      "path": "/blogs/test-topic/test-article"
     }
   ],
   "featured": [
