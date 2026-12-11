@@ -9,8 +9,8 @@
     "bio": "",
     "timezone": "Asia/Shanghai",
     "github": {
-      "owner": "",
-      "repo": "",
+      "owner": "xiaohouzi0697",
+      "repo": "gitblog-studio",
       "branch": "main"
     }
   },
@@ -26,6 +26,18 @@
       "coverImage": "",
       "order": 10,
       "parent": ""
+    },
+    {
+      "id": "test-topic",
+      "title": "测试专题",
+      "path": "/blogs/test-topic/overview",
+      "parent": "",
+      "description": "",
+      "label": "",
+      "cover": "",
+      "coverImage": "",
+      "tone": "",
+      "order": 20
     }
   ],
   "articles": [
